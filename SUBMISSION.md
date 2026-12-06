@@ -6,10 +6,10 @@
 ## Artifact
 
 - Source (local): `/mnt/ext4_drive/bounty/xmr/haveno-dart`
-- Public repository: `https://github.com/neuralmint/haveno-dart`
+- Public repository: `https://github.com/neuralmint/haveno-dart` (branch `main`)
 - Package name: `haveno_dart_client` 0.1.0
 - Entry point: `package:haveno_dart_client/haveno_dart_client.dart`
-- Commit: `<commit-fill-after-push>`
+- Commit: `3a71ab6388a60bf0dd9c63cd10a8484cb2786871`
 - Evidence: `STATUS.md`, `test-results/`, `README.md`
 
 ## Suggested claim message

@@ -1,0 +1,8 @@
+.dart_tool/
+.tooling/
+build/
+pubspec.lock
+board.json
+issue435*.json
+observer.html
+post166*

@@ -1,0 +1,19 @@
+include: package:lints/recommended.yaml
+
+analyzer:
+  language:
+    strict-casts: true
+    strict-inference: true
+  errors:
+    deprecated_member_use: ignore
+    deprecated_member_use_from_same_package: ignore
+  exclude:
+    - lib/src/protobuf/**
+    - .tooling/**
+
+linter:
+  rules:
+    - avoid_dynamic_calls
+    - avoid_print
+    - prefer_final_locals
+    - unawaited_futures

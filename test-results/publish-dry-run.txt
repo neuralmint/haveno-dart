@@ -1,0 +1,54 @@
+$ dart pub publish --dry-run
+Resolving dependencies...
+Downloading packages...
+  lints 5.1.1 (6.1.0 available)
+Got dependencies!
+1 package has newer versions incompatible with dependency constraints.
+Try `dart pub outdated` for more information.
+Publishing haveno_dart_client 0.1.0 to https://pub.dev:
+├── CHANGELOG.md (<1 KB)
+├── LICENSE (11 KB)
+├── README.md (9 KB)
+├── analysis_options.yaml (<1 KB)
+├── example
+│   └── main.dart (1 KB)
+├── lib
+│   ├── haveno_dart_client.dart (<1 KB)
+│   └── src
+│       ├── config.dart (2 KB)
+│       ├── haveno_client.dart (48 KB)
+│       ├── haveno_error.dart (<1 KB)
+│       ├── haveno_utils.dart (5 KB)
+│       ├── protobuf
+│       │   ├── grpc.pb.dart (512 KB)
+│       │   ├── grpc.pbenum.dart (4 KB)
+│       │   ├── grpc.pbgrpc.dart (112 KB)
+│       │   ├── grpc.pbjson.dart (121 KB)
+│       │   ├── pb.pb.dart (1000 KB)
+│       │   ├── pb.pbenum.dart (57 KB)
+│       │   └── pb.pbjson.dart (334 KB)
+│       └── task_looper.dart (2 KB)
+├── pubspec.yaml (<1 KB)
+├── test
+│   ├── api_surface_test.dart (3 KB)
+│   ├── client_account_test.dart (16 KB)
+│   ├── client_market_test.dart (20 KB)
+│   ├── client_monero_test.dart (16 KB)
+│   ├── client_trading_test.dart (14 KB)
+│   ├── haveno_utils_test.dart (6 KB)
+│   ├── notifications_test.dart (6 KB)
+│   ├── process_test.dart (4 KB)
+│   ├── reconnect_test.dart (1 KB)
+│   ├── smoke_test.dart (<1 KB)
+│   └── support
+│       └── fake_daemon.dart (5 KB)
+└── tool
+    ├── generate_protos.sh (<1 KB)
+    └── proto
+        ├── grpc.proto (30 KB)
+        └── pb.proto (62 KB)
+
+Total compressed archive size: 300 KB.
+The server may enforce additional checks.
+
+Package has 0 warnings.

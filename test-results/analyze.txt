@@ -1,0 +1,9 @@
+$ dart --version
+Dart SDK version: 3.14.2 (stable) (Tue Dec 1 00:07:37 2026 -0800) on "linux_x64"
+
+$ dart analyze
+Analyzing haveno-dart...
+No issues found!
+
+$ dart format --output=none --set-exit-if-changed lib/src/config.dart lib/src/haveno_client.dart lib/src/haveno_error.dart lib/src/haveno_utils.dart lib/src/task_looper.dart lib/haveno_dart_client.dart example test
+Formatted 18 files (0 changed) in 0.05 seconds.

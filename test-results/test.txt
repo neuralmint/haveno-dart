@@ -1,0 +1,106 @@
+$ dart test
+00:00 +0: loading test/haveno_utils_test.dart
+00:00 +0: test/haveno_utils_test.dart: HavenoUtils converts XMR to atomic units exactly
+00:00 +1: test/process_test.dart: starts a process and parses daemon metadata
+00:00 +2: test/process_test.dart: starts a process and parses daemon metadata
+00:00 +3: test/process_test.dart: starts a process and parses daemon metadata
+00:00 +4: test/process_test.dart: starts a process and parses daemon metadata
+00:00 +5: test/process_test.dart: starts a process and parses daemon metadata
+00:00 +6: test/process_test.dart: starts a process and parses daemon metadata
+00:00 +7: test/process_test.dart: starts a process and parses daemon metadata
+00:00 +8: test/process_test.dart: starts a process and parses daemon metadata
+00:00 +9: test/process_test.dart: starts a process and parses daemon metadata
+00:00 +10: test/process_test.dart: starts a process and parses daemon metadata
+00:00 +11: test/smoke_test.dart: getVersion talks to the fake daemon
+00:00 +12: test/smoke_test.dart: getVersion talks to the fake daemon
+00:00 +13: test/smoke_test.dart: getVersion talks to the fake daemon
+00:00 +14: test/smoke_test.dart: getVersion talks to the fake daemon
+00:00 +15: test/smoke_test.dart: getVersion talks to the fake daemon
+00:00 +16: test/smoke_test.dart: getVersion talks to the fake daemon
+00:00 +17: test/smoke_test.dart: getVersion talks to the fake daemon
+00:00 +18: test/smoke_test.dart: getVersion talks to the fake daemon
+00:00 +19: test/smoke_test.dart: getVersion talks to the fake daemon
+Error gracefully shutting down havenod: gRPC Error (code: 14, codeName: UNAVAILABLE, message: Error connecting: SocketException: Connection refused (OS Error: Connection refused, errno = 111), address = 127.0.0.1, port = 37800, details: null, rawResponse: null, trailers: {})
+00:00 +20: test/smoke_test.dart: getVersion talks to the fake daemon
+00:00 +21: test/haveno_utils_test.dart: TaskLooper start twice is a no-op
+00:00 +22: test/haveno_utils_test.dart: TaskLooper rejects non-positive periods
+00:00 +23: test/haveno_utils_test.dart: TaskLooper stop before start throws
+00:00 +24: test/haveno_utils_test.dart: TaskLooper targetFixedPeriod compensates for task duration
+00:00 +25: test/notifications_test.dart: delivers notifications to every listener
+00:00 +26: test/client_monero_test.dart: Monero connections adds string and structured connections
+00:00 +27: test/client_monero_test.dart: Monero connections adds string and structured connections
+00:00 +28: test/client_market_test.dart: prices reads all prices and asset codes
+00:00 +29: test/reconnect_test.dart: client reconnects after the daemon restarts on the same port
+00:00 +30: test/reconnect_test.dart: client reconnects after the daemon restarts on the same port
+00:00 +31: test/reconnect_test.dart: client reconnects after the daemon restarts on the same port
+00:00 +32: test/reconnect_test.dart: client reconnects after the daemon restarts on the same port
+00:00 +33: test/reconnect_test.dart: client reconnects after the daemon restarts on the same port
+00:00 +34: test/reconnect_test.dart: client reconnects after the daemon restarts on the same port
+00:00 +35: test/reconnect_test.dart: client reconnects after the daemon restarts on the same port
+00:00 +36: test/reconnect_test.dart: client reconnects after the daemon restarts on the same port
+00:00 +37: test/reconnect_test.dart: client reconnects after the daemon restarts on the same port
+00:00 +38: test/reconnect_test.dart: client reconnects after the daemon restarts on the same port
+00:00 +39: test/reconnect_test.dart: client reconnects after the daemon restarts on the same port
+00:00 +40: test/notifications_test.dart: sends keep-alive notifications periodically
+00:00 +41: test/notifications_test.dart: sends keep-alive notifications periodically
+00:00 +42: test/notifications_test.dart: sends keep-alive notifications periodically
+00:00 +43: test/notifications_test.dart: sends keep-alive notifications periodically
+00:00 +44: test/notifications_test.dart: sends keep-alive notifications periodically
+00:00 +45: test/notifications_test.dart: sends keep-alive notifications periodically
+00:00 +46: test/notifications_test.dart: sends keep-alive notifications periodically
+00:00 +47: test/notifications_test.dart: sends keep-alive notifications periodically
+00:00 +48: test/notifications_test.dart: sends keep-alive notifications periodically
+00:00 +49: test/client_monero_test.dart: XMR wallet reads heights and balances
+00:00 +50: test/client_monero_test.dart: XMR wallet reads heights and balances
+00:00 +51: test/client_account_test.dart: construction requires url and password
+00:00 +52: test/client_account_test.dart: construction requires url and password
+00:00 +53: test/notifications_test.dart: reconnects the notification stream after an error
+00:00 +54: test/notifications_test.dart: reconnects the notification stream after an error
+00:00 +55: test/notifications_test.dart: reconnects the notification stream after an error
+00:00 +56: test/notifications_test.dart: reconnects the notification stream after an error
+00:00 +57: test/notifications_test.dart: reconnects the notification stream after an error
+00:01 +58: test/notifications_test.dart: reconnects the notification stream after an error
+00:01 +59: test/notifications_test.dart: reconnects the notification stream after an error
+00:01 +60: test/client_account_test.dart: construction accepts a URL without a scheme
+00:01 +61: test/client_account_test.dart: construction accepts a URL without a scheme
+00:01 +62: test/client_account_test.dart: construction accepts a URL without a scheme
+00:01 +63: test/notifications_test.dart: disconnect removes all listeners
+00:01 +64: test/notifications_test.dart: disconnect removes all listeners
+00:01 +65: test/notifications_test.dart: disconnect removes all listeners
+00:01 +66: test/notifications_test.dart: disconnect removes all listeners
+00:01 +67: test/notifications_test.dart: disconnect removes all listeners
+00:01 +68: test/notifications_test.dart: disconnect removes all listeners
+00:01 +69: test/notifications_test.dart: disconnect removes all listeners
+00:01 +70: test/notifications_test.dart: disconnect removes all listeners
+00:01 +71: test/notifications_test.dart: disconnect removes all listeners
+00:01 +72: test/client_account_test.dart: version and account state changePassword, closeAccount and deleteAccount
+00:01 +73: test/client_account_test.dart: version and account state changePassword, closeAccount and deleteAccount
+00:01 +74: test/client_market_test.dart: trade statistics reads trade statistics
+00:01 +75: test/client_trading_test.dart: trades reads a trade by id
+00:01 +76: test/client_trading_test.dart: trades reads a trade by id
+00:01 +77: test/client_trading_test.dart: trades reads a trade by id
+00:01 +78: test/client_trading_test.dart: trades reads a trade by id
+00:01 +79: test/client_trading_test.dart: trades reads a trade by id
+00:01 +80: test/client_trading_test.dart: trades reads a trade by id
+00:01 +81: test/client_account_test.dart: create and open account awaitAppInitialized cleans up the listener when the check fails
+00:01 +82: test/client_account_test.dart: create and open account awaitAppInitialized cleans up the listener when the check fails
+00:01 +83: test/client_trading_test.dart: trades lists trades with and without a category
+00:01 +84: test/client_account_test.dart: create and open account awaitAppInitialized resolves on APP_INITIALIZED notification
+00:01 +85: test/client_account_test.dart: create and open account awaitAppInitialized resolves on APP_INITIALIZED notification
+00:01 +86: test/client_trading_test.dart: trades takeOffer failure surfaces availability result and description
+00:01 +87: test/client_account_test.dart: backup and restore backupAccount streams chunks to the sink and counts bytes
+00:01 +88: test/client_trading_test.dart: trades confirms payments and completes a trade
+00:01 +89: test/client_trading_test.dart: trades confirms payments and completes a trade
+00:01 +90: test/client_account_test.dart: backup and restore restoreAccount chunks large archives
+00:01 +91: test/client_account_test.dart: backup and restore restoreAccount chunks large archives
+00:01 +92: test/client_account_test.dart: backup and restore restoreAccount chunks large archives
+00:01 +93: test/client_trading_test.dart: disputes reads a dispute and all disputes
+00:01 +94: test/client_account_test.dart: backup and restore restoreXmrWalletFromSeed sends seed and restore point
+00:01 +95: test/client_trading_test.dart: disputes missing dispute is an error
+00:01 +96: test/client_trading_test.dart: disputes opens a dispute
+00:01 +97: test/client_trading_test.dart: disputes resolves a dispute with and without a custom amount
+00:01 +98: test/client_trading_test.dart: disputes sends a dispute chat message with attachments
+00:01 +99: test/client_trading_test.dart: error mapping gRPC failures become HavenoError with status code and message
+00:01 +100: test/client_trading_test.dart: error mapping unavailable daemon maps to HavenoError
+00:01 +101: test/client_trading_test.dart: error mapping call timeout maps to deadlineExceeded
+00:01 +102: All tests passed!

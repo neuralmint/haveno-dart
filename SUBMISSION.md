@@ -73,6 +73,10 @@ dart pub publish --dry-run
 - No live daemon was available in the development environment; transport and
   protocol behavior are verified with an in-process gRPC server. No funds,
   mainnet, or production deployment were used.
+- Licensing: the port's Dart code is Apache-2.0 (matching `haveno-ts`). The
+  `.proto` files under `tool/proto/` come from Haveno and remain AGPL-3.0; the
+  generated bindings derived from them are AGPL-3.0. See
+  `THIRD_PARTY_NOTICES.md` and `tool/proto/LICENSE`.
 - Optional live smoke test: `dart run example/main.dart` against a local/testnet
   daemon.
 ```

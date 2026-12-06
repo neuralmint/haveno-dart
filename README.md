@@ -229,5 +229,9 @@ implementations are:
 
 ## License
 
-Apache License 2.0. See [LICENSE](LICENSE). The API shape and protobuf
-definitions originate from the Haveno project.
+The port's own Dart code is Apache License 2.0. See [LICENSE](LICENSE).
+
+The `.proto` sources in `tool/proto/` are from the Haveno project and remain
+AGPL-3.0 (see `tool/proto/LICENSE`). The generated bindings in
+`lib/src/protobuf/` are derived from them and are AGPL-3.0. The API shape is
+ported from `haveno-ts` (Apache-2.0). See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
